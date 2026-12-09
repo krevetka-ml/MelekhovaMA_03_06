@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Melekhov.fde1ac4c\\Debug\\helper1.obj",
+            "outputs": [
+                "Melekhov.fde1ac4c\\Debug\\helper1.cpp.obj.dt.module.json",
+                "Melekhov.fde1ac4c\\Debug\\helper1.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

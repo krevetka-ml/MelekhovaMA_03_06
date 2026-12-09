@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Melekhov.fde1ac4c\\Debug\\MelekhovaMA_03_06.obj",
+            "outputs": [
+                "Melekhov.fde1ac4c\\Debug\\MelekhovaMA_03_06.cpp.obj.dt.module.json",
+                "Melekhov.fde1ac4c\\Debug\\MelekhovaMA_03_06.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
